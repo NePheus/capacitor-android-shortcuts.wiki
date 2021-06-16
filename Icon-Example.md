@@ -1,6 +1,6 @@
 It is possible to set an icon of a shortcut by passing a base64 string with the `iconBitmap` option. In Java it will be decoded by the BitmapFactory. The Bitmap class will only represent PNG, JPG and GIF formats (see [Bitmap](https://developer.android.com/guide/topics/resources/drawable-resource.html#Bitmap)).
 
-Example with FontAwesome icon:
+### Example with FontAwesome icon
 * Visit [FontAwesome](https://fontawesome.com) and open the details page of any icon. Download the SVG locally.
 * Visit [Vectr](https://vectr.com) and click on `Upload Image` in the left sidebar.
 * Optionally you can select the path of the SVG by clicking on it and i.e. change the color of it.
@@ -8,7 +8,7 @@ Example with FontAwesome icon:
 * Visit [PNG to Base64](https://base64.guru/converter/encode/image/png), choose your file, select the output format `Plain text` and click `Encode PNG to Base64`.
 * Pass the base64 output to the `iconBitmap` property of the plugin.
 
-Example with static resource:
+### Example with static resource
 ```
 this._httpClient.get(`assets/shortcut-icon.png`, { responseType: 'blob' }).subscribe((blob) => {
     var reader = new FileReader();
